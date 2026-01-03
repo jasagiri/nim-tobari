@@ -1,0 +1,38 @@
+# Nim build artifacts
+/build/
+/bin/
+nimcache/
+.nimcache/
+
+# Compiled binaries
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
+
+# Coverage reports
+coverage.html
+coverage.lcov
+*.lcov
+
+# Generated documentation
+/htmldocs/
+
+# macOS
+.DS_Store
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local configuration
+*.local
+.env
+.env.*
+
+# Test artifacts
+/tobari/
